@@ -101,7 +101,7 @@ h3 { font-size: 14px; }
 .summary strong { font: 30px/1.2 Georgia, serif; margin-top: 4px; overflow-wrap: anywhere; }
 .summary.balance { background: #e8e8f3; border-color: #dcdced; }
 .panel { padding: 15px 17px; }
-.chart-grid { grid-template-columns: 1.12fr 1fr; }
+.chart-grid { grid-template-columns: 1fr 1fr; }
 .donut-body { display: grid; grid-template-columns: minmax(115px, 160px) 1fr; gap: 10px; align-items: center; margin-top: 8px; }
 .donut { display: block; width: 100%; }
 .donut text { text-anchor: middle; fill: var(--ink); }
