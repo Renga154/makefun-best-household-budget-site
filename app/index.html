@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <title>Yen &amp; Day · Household Kakeibo</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#/" aria-label="Yen and Day overview">
+        <span class="brand-mark" aria-hidden="true">¥</span>
+        <span><strong>Yen &amp; Day</strong><small>Household kakeibo</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#/" data-view="overview"><span aria-hidden="true">◫</span>Overview</a>
+        <a href="#/ledger" data-view="ledger"><span aria-hidden="true">≡</span>Ledger</a>
+        <a href="#/budgets" data-view="budgets"><span aria-hidden="true">▤</span>Budgets</a>
+        <a href="#/goals" data-view="goals"><span aria-hidden="true">◎</span>Goals</a>
+      </nav>
+      <p class="sidebar-note">All amounts in Japanese yen</p>
+    </aside>
+    <main>
+      <header class="page-header">
+        <h1 id="page-title">Overview</h1>
+        <div class="header-actions">
+          <div class="month-picker" aria-label="Select month">
+            <button type="button" data-month="-1" aria-label="Previous month">‹</button>
+            <span id="month-label" aria-live="polite"></span>
+            <button type="button" data-month="1" aria-label="Next month">›</button>
+          </div>
+          <button type="button" class="primary add-button" data-add>＋ <span>Add transaction</span></button>
+        </div>
+      </header>
+      <p id="notice" role="status"></p>
+      <div id="content"></div>
+    </main>
+  </div>
+
+  <dialog id="editor" aria-labelledby="dialog-title">
+    <form id="editor-form">
+      <div class="dialog-heading">
+        <h2 id="dialog-title"></h2>
+        <button type="button" data-close aria-label="Close dialog">×</button>
+      </div>
+      <div id="fields"></div>
+      <div class="dialog-actions">
+        <button type="button" id="remove" hidden>Delete transaction</button>
+        <button type="button" data-close>Cancel</button>
+        <button class="primary" id="save" type="submit">Save</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
