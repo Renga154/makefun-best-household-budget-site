@@ -2,5 +2,5 @@
   { "file": "1-dashboard.png", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
   { "file": "2-ledger.png", "path": "#/ledger", "viewport": { "width": 1280, "height": 800 } },
   { "file": "3-budgets.png", "path": "#/budgets", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "4-phone.png", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+  { "file": "4-goals.png", "path": "#/goals", "viewport": { "width": 1280, "height": 800 } }
 ]
